@@ -49,7 +49,7 @@ ipnet = "2"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 thiserror = "2"
-resvg = "0.50"
+resvg = "0.51"
 tiny-skia = "0.12"
 fontdb = "0.24"
 base64 = "0.23"
